@@ -61,6 +61,10 @@ public enum MNGScale {
     public static let componentPermissionPromptRadius: CGFloat = 5
     /// Manage App Subscription and Cancel buttons height (iOS)
     public static let componentModalButtonHeight: CGFloat = 44
+    /// Manage App Subscription and Cancel buttons corner radius (iOS)
+    public static let componentModalButtonRadius: CGFloat = 8
+    /// Cancel button black outline (white fill) (iOS)
+    public static let componentModalButtonBorderWidth: CGFloat = 1
     /// Newsletters buttons minimum height (incl. Apple / Google sign-in) (iOS)
     public static let componentNewslettersButtonHeight: CGFloat = 52
     /// Newsletters buttons corner radius (iOS)
@@ -69,6 +73,8 @@ public enum MNGScale {
     public static let componentNewslettersButtonIcon: CGFloat = 22
     /// Gap between icon and label in Newsletters buttons (iOS)
     public static let componentNewslettersButtonIconGap: CGFloat = 12
+    /// Newsletters / Apple / Google sign-in outline (iOS)
+    public static let componentNewslettersButtonBorderWidth: CGFloat = 1
     /// Loading indicator card corner radius (iOS)
     public static let componentLoadingIndicatorRadius: CGFloat = 12
     /// Sport symbol in tournament loading (SF Symbols) (iOS)
