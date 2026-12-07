@@ -44,3 +44,4 @@ Legend: ✅ done · 🔄 in progress · ⏸ waiting on review/input · ⬜ not s
 - **2026-11-25** — DEC-29 (Core mng_apps_core_ds): icons/traced/ removed (traces were not professional quality). iOS icons use SF Symbols: the list is Core docs/ICON-REPLACEMENTS.md; vectors from Core scripts/sf_symbols_vectors.swift on Karl's Mac.
 - **2026-11-25** — DEC-29 redraws (Core mng_apps_core_ds scripts/redraw_icons.py): icons/redrawn/unfollow-topic.svg (list version) and enews-coach-arrow.svg.
 - **2026-11-25** — icons/redrawn/unfollow-topic.svg removed: Karl redraws it (Core mng_apps_core_ds).
+- **2026-12-07** — Scale tokens regenerated (modal-button radius / border, newsletters outline; Core mng_apps_core_ds). Figma: Components · Button › 05 (Button/Modal, Button/Sign in), Controls › 04 (Push prompt, Segmented control, Loading indicator), App shell › 03 (Section header band), page Icons · Components (58 SF Symbols). CLAUDE.md status corrected.
