@@ -1,5 +1,7 @@
 # MNG iOS Design System
 
+**Bug report:** [MNG Apps Bug Report](https://docs.google.com/document/d/1Pl-U1vZNHfCaq6mc-qQ9DHUowqq86FEeT13ix_FmSf8/edit) (Google Doc: production bugs found while building the design systems, accessibility items first; source: [docs/BUG-REPORT.md](https://github.com/dfmedia/mng_apps_core_ds/blob/main/docs/BUG-REPORT.md)).
+
 iOS-only atoms, patterns and token exceptions for MNG's 77 iOS market apps. Builds on the [MNG Apps Core Design System](https://github.com/dfmedia/mng_apps_core_ds).
 
 - Figma: MNG iOS Design System (`uNxwBNoP4ODDUFGByi73mZ`)
