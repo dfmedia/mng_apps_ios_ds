@@ -123,7 +123,7 @@ public enum MNGBrandPalettes {
         navbar: UIColor(mngHex: 0xFFFFFF)  /* #ffffff · rgb(255, 255, 255) */,
         navtext: UIColor(mngHex: 0x333333)  /* #333333 · rgb(51, 51, 51) */,
         tabbar: UIColor(mngHex: 0xFFFFFF)  /* #ffffff · rgb(255, 255, 255) */,
-        tabactive: UIColor(mngHex: 0x4591E0)  /* #4591e0 · rgb(69, 145, 224) */,
+        tabactive: UIColor(mngHex: 0x4492E0)  /* #4492e0 · rgb(68, 146, 224) */,
         tabinactive: UIColor(mngHex: 0x333333)  /* #333333 · rgb(51, 51, 51) */,
         action: UIColor(mngHex: 0x4492E0)  /* #4492e0 · rgb(68, 146, 224) */,
         alert: UIColor(mngHex: 0xCF000E)  /* #cf000e · rgb(207, 0, 14) */,
@@ -456,12 +456,12 @@ public enum MNGBrandPalettes {
     )
     /// Delaware County Daily Times (TDCD)
     public static let tdcd = MNGBrandPalette(
-        navbar: UIColor(mngHex: 0x5B9BC8)  /* #5b9bc8 · rgb(91, 155, 200) */,
+        navbar: UIColor(mngHex: 0x539CC4)  /* #539cc4 · rgb(83, 156, 196) */,
         navtext: UIColor(mngHex: 0xFFFFFF)  /* #ffffff · rgb(255, 255, 255) */,
-        tabbar: UIColor(mngHex: 0x5B9BC8)  /* #5b9bc8 · rgb(91, 155, 200) */,
+        tabbar: UIColor(mngHex: 0x539CC4)  /* #539cc4 · rgb(83, 156, 196) */,
         tabactive: UIColor(mngHex: 0x000000)  /* #000000 · rgb(0, 0, 0) */,
         tabinactive: UIColor(mngHex: 0xFFFFFF)  /* #ffffff · rgb(255, 255, 255) */,
-        action: UIColor(mngHex: 0x5B9BC8)  /* #5b9bc8 · rgb(91, 155, 200) */,
+        action: UIColor(mngHex: 0x539CC4)  /* #539cc4 · rgb(83, 156, 196) */,
         alert: UIColor(mngHex: 0xCF000E)  /* #cf000e · rgb(207, 0, 14) */,
         alerttext: UIColor(mngHex: 0xFFFFFF)  /* #ffffff · rgb(255, 255, 255) */,
         sectiontabbar: UIColor(mngHex: 0xFFFFFF)  /* #ffffff · rgb(255, 255, 255) */,
