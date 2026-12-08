@@ -21,7 +21,7 @@ Shipped-code data and the iOS vs Android comparisons stay in the Core repo (`dat
 
 ## Status
 
-Figma file pages: Components · Button (Button/Primary and Text link over the Core Button, Subscription option, Button/Modal, Button/Sign in), Type · Text styles (iOS text styles), Components · Controls (switch, slider, checkbox, savings label, push prompt, segmented control, loading indicator), Components · App shell (top bar, section tabs, breaking-news banner, tab bar, section header band, header band exceptions). Variables: platform collections (Components, Controls, Shell theme, System colors, Spacing, Breakpoints) aliasing Core. Repo: generated tokens (Tokens/), component code (Components/), SF Symbol and redrawn icons (icons/). Icon components next. Track work in `PROGRESS.md`.
+Figma file pages: Components · Button (Button/Primary and Text link over the Core Button, Subscription option, Button/Modal, Button/Sign in), Type · Text styles (iOS text styles), Components · Controls (switch, slider, checkbox, savings label, push prompt, segmented control, loading indicator), Components · App shell (top bar, section tabs, breaking-news banner, tab bar, section header band, header band exceptions). Variables: platform collections (Components, Controls, Shell theme, System colors, Spacing, Breakpoints) aliasing Core. Repo: generated tokens (Tokens/), component code (Components/), SF Symbol and redrawn icons (icons/), market home-tab icons (icons/home-tab/) and market logos as shipped (assets/markets/, DEC-32). Figma also has Icons · Components (SF Symbols). Track work in `PROGRESS.md`.
 
 ## Tokens (generated, DEC-04)
 

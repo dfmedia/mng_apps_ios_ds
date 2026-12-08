@@ -1,0 +1,15 @@
+{
+  "images": [
+    {
+      "filename": "PSN_App_iOS_Lettermark_Dark_Sm_48xVAR.svg",
+      "idiom": "universal"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  },
+  "properties": {
+    "preserves-vector-representation": true
+  }
+}

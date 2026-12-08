@@ -1,0 +1,15 @@
+{
+  "images": [
+    {
+      "filename": "TS_App_iOS_MainLogo_White_Dark_Lg_51xVAR.svg",
+      "idiom": "universal"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  },
+  "properties": {
+    "preserves-vector-representation": true
+  }
+}

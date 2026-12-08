@@ -1,0 +1,15 @@
+{
+  "images" : [
+    {
+      "filename" : "SS_AppIcon_Transparent_80.svg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  },
+  "properties" : {
+    "preserves-vector-representation" : true
+  }
+}

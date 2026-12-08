@@ -1,0 +1,23 @@
+{
+  "images": [
+    {
+      "filename": "TDH_Web_MainLogo_White_2000xVAR.png",
+      "idiom": "universal",
+      "scale": "1x"
+    },
+    {
+      "filename": "TDH_Web_MainLogo_White_2000xVAR 1.png",
+      "idiom": "universal",
+      "scale": "2x"
+    },
+    {
+      "filename": "TDH_Web_MainLogo_White_2000xVAR 2.png",
+      "idiom": "universal",
+      "scale": "3x"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}
